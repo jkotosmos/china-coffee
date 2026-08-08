@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /*?*sort=
+Disallow: /*?*q=
+
+Sitemap: https://jkotosmos.github.io/china-coffee/sitemap.xml
